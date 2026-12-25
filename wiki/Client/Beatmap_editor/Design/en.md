@@ -49,7 +49,9 @@ If there is a transformation, that transformation is lighted with it's colour an
 
 ### Top-Right (Readings)
 
+::: Infobox
 ![Readings](img/SE_R.jpg "Readings")
+:::
 
 Shows the **readings** and a **toggle to add a background image/video.** The toggle is self-explanatory.
 
