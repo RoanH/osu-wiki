@@ -60,7 +60,7 @@ For the readings, **x/y** are your *own* mouse coordinates on the beatmap and wi
 #### Layer Toggles
 
 ::: Infobox
-![Layer Toggles](img/SE_LT_B.jpg?1 "Layer Toggles")
+![](img/SE_LT_B.jpg?1 "Layer Toggles")
 :::
 
 These will **disable/enable layers from being shown.** If you do not want to see the passing scene (that is always on top of the fail scene in editor), turn "Passing" off and enjoy the fail scene. This is useful when you want to see commands for different objects but something is in the way.
@@ -90,11 +90,11 @@ To use them:
 4. Set the effect usage (move up or down your mouse to trigger)
 5. Rinse and Repeat.
 
+##### Transformation effects (timeframe-based)
+
 ::: Infobox
 ![Transformations buttons](img/SE_TRANS.jpg?1 "Transformations buttons")
 :::
-
-##### Transformation effects (timeframe-based)
 
 | Command | Usage |
 | :-- | :-- |
