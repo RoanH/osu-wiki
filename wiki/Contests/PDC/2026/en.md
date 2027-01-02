@@ -6,7 +6,7 @@ tags:
 
 # Pending Cup 2026
 
-![Pending Cup 2026 banner](img/banner.jpg)
+![Pending Cup 2026 banner](img/banner.png)
 
 The **Pending Cup** is originally a Chinese mapping contest, which had its first iteration in 2013 held by [NatsumeRin](https://osu.ppy.sh/users/151679). This year marks the 14th iteration, hosted by ::{ flag=HK }:: [Chaoslitz](https://osu.ppy.sh/users/3621552), ::{ flag=CN }:: [FcEazy](https://osu.ppy.sh/users/7825227), ::{ flag=CN }:: [iBell](https://osu.ppy.sh/users/4298072), ::{ flag=CN }:: [Mafumafu](https://osu.ppy.sh/users/3076909), and ::{ flag=HK }:: [seros](https://osu.ppy.sh/users/10562853).
 
